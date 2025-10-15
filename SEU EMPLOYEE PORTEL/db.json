@@ -1,0 +1,187 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@seunits.com",
+      "password": "admin123",
+      "groups": [],
+      "active": true,
+      "role": "admin",
+      "createdAt": "2024-01-01T09:00:00Z"
+    },
+    {
+      "id": "1758881781014",
+      "name": "krrish",
+      "email": "krrish@seunits.com",
+      "password": "krrish123",
+      "groups": [
+        "1758882773173",
+        "2"
+      ],
+      "active": true,
+      "role": "employee",
+      "createdAt": "2025-09-26T10:16:21.014Z"
+    },
+    {
+      "id": "567897653",
+      "name": "Prapti",
+      "email": "prapti@gmail.com",
+      "password": "prapti1234",
+      "groups": [],
+      "active": true,
+      "role": "employee",
+      "createdAt": "2025-09-26T10:16:21.014Z"
+    },
+    {
+      "id": "1759748523017",
+      "name": "khush",
+      "email": "khush@seunits.com",
+      "password": "khush123",
+      "groups": [
+        "1"
+      ],
+      "active": true,
+      "role": "employee",
+      "createdAt": "2025-10-06T11:02:03.017Z"
+    },
+    {
+      "id": "1760432757607",
+      "name": "rakhi",
+      "email": "rakhi@seunits.com",
+      "password": "rakhi123",
+      "groups": [
+        "1"
+      ],
+      "active": true,
+      "role": "employee",
+      "createdAt": "2025-10-14T09:05:57.607Z"
+    },
+    {
+      "id": "1760432899737",
+      "name": "zoozoo",
+      "email": "zoozoo@seunits.com",
+      "password": "zoozoo123",
+      "groups": [
+        "2"
+      ],
+      "active": true,
+      "role": "employee",
+      "createdAt": "2025-10-14T09:08:19.737Z"
+    }
+  ],
+  "groups": [
+    {
+      "id": "1",
+      "name": "Development Team",
+      "members": [
+        "2",
+        "3",
+        "1759748523017",
+        "1760432757607"
+      ],
+      "createdAt": "2024-01-01T09:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Marketing Team",
+      "members": [
+        "2",
+        "4",
+        "1758881781014",
+        "1760432899737"
+      ],
+      "createdAt": "2024-01-01T09:00:00Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "1",
+      "groupId": "1",
+      "senderId": "2",
+      "senderName": "John Doe",
+      "content": "Good morning team! Ready for today's sprint?",
+      "timestamp": "2024-12-20T09:30:00Z",
+      "type": "text"
+    },
+    {
+      "id": "2",
+      "groupId": "1",
+      "senderId": "3",
+      "senderName": "Jane Smith",
+      "content": "Yes! Looking forward to it. Let's crush those bugs!",
+      "timestamp": "2024-12-20T09:35:00Z",
+      "type": "text"
+    },
+    {
+      "id": "3",
+      "groupId": "2",
+      "senderId": "2",
+      "senderName": "John Doe",
+      "content": "Marketing campaign is ready for review",
+      "timestamp": "2024-12-20T10:00:00Z",
+      "type": "text"
+    }
+  ],
+  "workUploads": [
+    {
+      "id": "1759748596578",
+      "groupId": "1",
+      "employeeId": "1759748523017",
+      "employeeName": "khush",
+      "title": "html file",
+      "description": "vhgvcj,ks",
+      "files": [
+        "Sudarsana_MOU.pdf"
+      ],
+      "timestamp": "2025-10-06T11:03:16.578Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "1758883429306",
+      "employeeId": "1758881781014",
+      "employeeName": "krrish",
+      "date": "2025-09-26",
+      "checkInTime": "16:13:49",
+      "status": "late",
+      "checkOutTime": null
+    },
+    {
+      "id": "1758951572052",
+      "employeeId": "1758881781014",
+      "employeeName": "krrish",
+      "date": "2025-09-27",
+      "checkInTime": "11:09:32",
+      "status": "late",
+      "checkOutTime": null
+    },
+    {
+      "id": "1759748554298",
+      "employeeId": "1759748523017",
+      "employeeName": "khush",
+      "date": "2025-10-06",
+      "checkInTime": "16:32:34",
+      "status": "late",
+      "checkOutTime": null
+    },
+    {
+      "id": "1760432823187",
+      "employeeId": "1760432757607",
+      "employeeName": "rakhi",
+      "date": "2025-10-14",
+      "checkInTime": "14:37:03",
+      "status": "late",
+      "checkOutTime": null
+    },
+    {
+      "id": "1760432931819",
+      "employeeId": "1760432899737",
+      "employeeName": "zoozoo",
+      "date": "2025-10-14",
+      "checkInTime": "14:38:51",
+      "status": "late",
+      "checkOutTime": null
+    }
+  ]
+}
